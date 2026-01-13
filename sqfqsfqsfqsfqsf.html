@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Birthday My Love</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Georgia', serif;
+      color: #ffffff;
+      background:
+        linear-gradient(rgba(255,182,193,0.7), rgba(255,182,193,0.7)),
+        url("https://wallpapercave.com/wp/wp7223238.jpg");
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      overflow-x: hidden;
+    }
+
+    .cover {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      cursor: pointer;
+    }
+
+    .cover h1 {
+      font-size: 3.5em;
+      margin-bottom: 10px;
+    }
+
+    .cover h2 {
+      font-size: 1.6em;
+      font-weight: normal;
+    }
+
+    .tap {
+      margin-top: 30px;
+      opacity: 0.9;
+      font-size: 1em;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: auto;
+      padding: 60px 20px;
+    }
+
+    .card {
+      background: rgba(255, 182, 193, 0.3);
+      border-radius: 25px;
+      padding: 35px;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 15px 40px rgba(0,0,0,0.25);
+    }
+
+    p {
+      font-size: 1.1em;
+      line-height: 1.9;
+      white-space: pre-line;
+    }
+
+    .signature {
+      margin-top: 40px;
+      font-size: 1.3em;
+      text-align: right;
+    }
+
+    .heart {
+      position: fixed;
+      bottom: -20px;
+      font-size: 22px;
+      animation: floatUp 7s linear infinite;
+    }
+
+    @keyframes floatUp {
+      from { transform: translateY(0); opacity: 1; }
+      to { transform: translateY(-110vh); opacity: 0; }
+    }
+
+    /* Hide YouTube iframe */
+    iframe {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      opacity: 0;
+      pointer-events: none;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 🎵 Djo - End of Beginning (YouTube Embed) -->
+  <iframe
+    id="music"
+    src="https://www.youtube.com/embed/6B5Yv6p4U8I?autoplay=1&mute=1&loop=1&playlist=6B5Yv6p4U8I"
+    frameborder="0"
+    allow="autoplay">
+  </iframe>
+
+  <!-- COVER -->
+  <section class="cover" onclick="startMusic()">
+    <h1>Happy Birthday 🎀</h1>
+    <h2>My Hello Kitty Queen 💕</h2>
+    <div class="tap">Tap anywhere to start the song 🎵</div>
+  </section>
+
+  <!-- MESSAGE -->
+  <div class="container">
+    <div class="card">
+      <p>
+bntiiiiiiiiiiiiiiiiiiiiiiiii nhbkkkkkkk bzffffffff ahhh happy Birthday 💖
+
+Firstly, Secondly This Website Is Ur First Gift 🎁  
+I love u alooot and I wish a big and happy life with u with me forever and ever  
+I love u alooooooooooot sweetie pie 💕
+
+rana dayrin 1 ans w 2 mois and its been the best time of my life  
+ive spent alooooottt of happy time with uuuuuuu  
+i cant imagine walah 🥹  
+
+happy 17 years of ur life 🎂  
+and more happiness in the next years bayna khtch raki m3aya ❤️  
+
+Waaaaa3333 I am happy  
+ik u will like this website 😌  
+nhbkkkkkkkkkkk bzfffffffffffffff bntiiiiiiiiiiiiiiii  
+
+much love for u 💕  
+ur getting prettier and wiser day by day  
+and i am falling in love with u harder day by day queen 👑  
+
+hawas t3i khalani nt3lm bzf swalh to make u happy  
+i am excited to build a happy and calm life with u  
+its the best era of my whole life 💖  
+
+i loooveee u alooot baby  
+nhbkkkk since i met u ive been happy with u  
+we faced everything together  
+
+nhbk bzff bntiii  
+drtlk hello kitty cuz u like it ik hehe 🎀🐱  
+
+nhbkkkk bzeeeeeeeeefffffffffff  
+seeee uuuuuuuuuu babbbbbbbbbyyyyyy 😘  
+come to msngr now ik ur so happy  
+
+aya ida hadi frhtk  
+be excited lal second gift w third hehe 😏  
+
+nbghiiiiiiiiiiiiiik 💖
+      </p>
+
+      <div class="signature">
+        UR LOVE,<br>
+        <strong>Younes ❤️</strong>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function startMusic() {
+      const iframe = document.getElementById("music");
+      iframe.src = iframe.src.replace("mute=1", "mute=0");
+    }
+
+    function createHeart() {
+      const heart = document.createElement("div");
+      heart.className = "heart";
+      heart.innerHTML = Math.random() > 0.5 ? "❤️" : "🎀";
+      heart.style.left = Math.random() * 100 + "vw";
+      heart.style.animationDuration = (4 + Math.random() * 4) + "s";
+      document.body.appendChild(heart);
+      setTimeout(() => heart.remove(), 7000);
+    }
+    setInterval(createHeart, 350);
+  </script>
+
+</body>
+</html>
